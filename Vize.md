@@ -1,4 +1,3 @@
-# Vize
 Nepomuk a Nepomucko jako v širokém smyslu slova kulturní, vzdělané a pulzující městečko, které se domluví se světem, je s ním v úzkém kontaktu, má rozhled a ze světa čerpá tu nejlepší inspiraci pro svůj rozkvět v mnoha směrech a dává inspiraci světu.
 
 ## O co jde
