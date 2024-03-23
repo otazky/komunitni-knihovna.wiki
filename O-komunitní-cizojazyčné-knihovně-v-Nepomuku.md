@@ -1,5 +1,3 @@
-# Vítejte na wikistránce komunitního projektu cizojazyčné knihovny v Nepomuku. 
-
 # Vize
 Nepomuk a Nepomucko jako v širokém smyslu slova kulturní, vzdělané a pulzující městečko, které se domluví se světem, je s ním v úzkém kontaktu, má rozhled a ze světa čerpá tu nejlepší inspiraci pro svůj rozkvět v mnoha směrech a dává inspiraci světu.
 
@@ -14,28 +12,28 @@ V prvotní (zkušební) fázi si v knihovně může půjčovat jen ten, kdo je s
 iQnihovna / qnihovna/ Βιβλιοθήκη / Bibliotéka/ Knihomol / Knihozor / Homo bibliothecus ??? 
 
 ## Jak to bude fungovat: 
-Půjčit si můžete vždy jen jednu knihu. 
-Teprve po jejím odevzdání si můžete půjčit další.
-V online databázi knih si vyhledáte jazyk/knihu, která vás zajímá, zjistíte, kdo ji aktuálně má a může půjčit, jestli a kdy je dostupná, kde si ji můžete vyzvednout /předat. 
-U některých cenných a těžko dostupných knih je třeba složit peněžní zálohu na dobu výpůjčky (výši určuje majitel, např. 1000 Kč)
-?? (možná až v budoucnu?) Výpůjčné je symbolických 10 Kč za 1 ks (50:50 opotřebování + příspěvek na výdaje podle hlasování komunity - nové knihy do fondu pro knihovnu či veřejné akce).
-(bude-li třeba) Na zálohy může být využit (zatím) soukromý transparentní účet, který výhradně poslouží jen tomuto projektu) – kde si zároveň lze zkontrolovat, jestli je kniha dostupná (poznámka bude uvádět zkratku čtenáře, jméno knihy/příjmení autora?)
+* Půjčit si můžete vždy jen jednu knihu. 
+* Teprve po jejím odevzdání si můžete půjčit další.
+* V online databázi knih si vyhledáte jazyk/knihu, která vás zajímá, zjistíte, kdo ji aktuálně má a může půjčit, jestli a kdy je dostupná, kde si ji můžete vyzvednout /předat. 
+* U některých cenných a těžko dostupných knih je třeba složit peněžní zálohu na dobu výpůjčky (výši určuje majitel, např. 1000 Kč)
+* ?? (možná až v budoucnu?) Výpůjčné je symbolických 10 Kč za 1 ks (50:50 opotřebování + příspěvek na výdaje podle hlasování komunity - nové knihy do fondu pro knihovnu či veřejné akce).
+* (bude-li třeba) Na zálohy může být využit (zatím) soukromý transparentní účet, který výhradně poslouží jen tomuto projektu) – kde si zároveň lze zkontrolovat, jestli je kniha dostupná (poznámka bude uvádět zkratku čtenáře, jméno knihy/příjmení autora?)
 
-##Předpokládané zahájení „provozu“
-duben 2024 
-předpokládaná frekvence půjčování knih (za celou knihovnu) – kolem 2-10 měsíčně celkem? (časem se uvidí)
-Postupné naplňování databáze – každý fond alespoň 1 knihu (majitel fondu zkouší kurátorsky uhádnout, co by se tak mohlo líbit ostatním zapojeným osobám)
+##  Předpokládané zahájení „provozu“
+* duben 2024 
+* předpokládaná frekvence půjčování knih (za celou knihovnu) – kolem 2-10 měsíčně celkem? (časem se uvidí)
+* Postupné naplňování databáze – každý fond alespoň 1 knihu (majitel fondu zkouší kurátorsky uhádnout, co by se tak mohlo líbit ostatním zapojeným osobám)
 
-## Veřejná činnost a aktivity knihovny
-Příležitostně pořádá knihovna osobní setkání nadšenců pro cizí jazyky, cizí kultury, setkání expatů žijících na Nepomucku aj. 
+## Další veřejná činnost a aktivity knihovny
+Příležitostně pořádá knihovna osobní setkání nadšenců pro cizí jazyky, cizí kultury, setkání expatů žijících na Nepomucku, svépomocné studijní nebo čtenářské kluby aj. 
 
 ## Kdo provoz (institucionálně a provozně) zaštiťuje
-spoluzakladatelé: Vadim Ivanevych, Miluš Kotišová
-spolupracující organizace by mohly nabídnout
-místa k vrácení/výpůjčce (v centru)
-umístění databáze online (Městská knihovna, fara)
-prostory pro příležitostná setkání?
-určitou formu propagace?
+* spoluzakladatelé: Vadim Ivanevych, Miluš Kotišová
+* spolupracující organizace by mohly nabídnout
+* místa k vrácení/výpůjčce (v centru)
+* umístění databáze online (Městská knihovna, fara)
+* prostory pro příležitostná setkání?
+* určitou formu propagace?
 	- Fénix  (zde možné vrátit knihu, ale žádné platby a nakládání s penězi)  
 	- Městská knihovna? (sdílená databáze???, zde možné půjčit/vrátit knihu?)
 	?? Muzeum? (zde možné vrátit, půjčit knihu?)
@@ -45,7 +43,6 @@ určitou formu propagace?
 ## Co zbývá udělat k založení:
 * Zapojit všechny zájemce ze schůzky - každý ať sepíše knihy, které je ochoten půjčit, kontakty na sebe, jak chce být osloven?
     DOTAZNIK: jaký jazyk dotyčného zajímá > jaká témata/literatura > navrhnout 5 knih > upřesnění zájmů > dalších 5 knih
-
 * Zvolit název
 * Vytvořit logo (Vadim)
 * Vytvořit první verzi databáze (3 a více fondů) - k 15.4. 2024 (emailem poslat MK, VI)
