@@ -27,12 +27,12 @@ iQnihovna / qnihovna/ Βιβλιοθήκη / Bibliotéka/ Knihomol / Knihozor / 
 ## Další veřejná činnost a aktivity knihovny
 Příležitostně pořádá knihovna osobní setkání nadšenců pro cizí jazyky, cizí kultury, setkání expatů žijících na Nepomucku, svépomocné studijní nebo čtenářské kluby aj. 
 
-## Kdo provoz (institucionálně a provozně) zaštiťuje
-* spoluzakladatelé: Vadim Ivanevych, Miluš Kotišová
+## Kdo provoz (dobrovolnicky, komunitně, institucionálně a provozně) zaštiťuje
+* spoluzakladatelé-dobrovolníci: Vadim Ivanevych, Miluš Kotišová
 * spolupracující organizace by mohly nabídnout
 * místa k vrácení/výpůjčce (v centru)
 * umístění databáze online (Městská knihovna, fara)
-* prostory pro příležitostná setkání?
+* prostory pro příležitostná setkání? (Městská knihovna)
 * určitou formu propagace?
 	- Fénix  (zde možné vrátit knihu, ale žádné platby a nakládání s penězi)  
 	- Městská knihovna? (sdílená databáze???, zde možné půjčit/vrátit knihu?)
