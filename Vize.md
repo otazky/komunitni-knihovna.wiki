@@ -7,8 +7,14 @@ Seznam knih k vypůjčení či k prezenčnímu studiu bude k nahlédnutí v onli
 V prvotní (zkušební) fázi si v knihovně může půjčovat jen ten, kdo je sám ochoten půjčovat vlastní knihy (min. 1).
 
 ## Uvažujeme o těchto názvech: 
-??? Cizojazykon/ Panlingua / Pansofia / Babylonia  / N-sapiens/ Nepomucenum/ NepomukKnih
-iQnihovna / qnihovna/ Βιβλιοθήκη / Bibliotéka/ Knihomol / Knihozor / Homo bibliothecus ??? 
+???Pučsi-pučmi/ Putschsi-putschmi/ iQnihovna / qnihovna/ Nepal knih/ Cizojazykon/ Panlingua / Pansofia / Babylonia  / N-sapiens/ Nepomucenum/ NepomukKnih / Βιβλιοθήκη / Bibliotéka/ Knihomol / Knihozor / Homo bibliothecus ??? 
+
+## Zájemci (majitelé fondů)
+* Pošlete nám seznam cizojazyčných knih k zařazení do katalogu (autor, název, vydavatel, rok (jazyk snad patrný z názvu). Je to i jako motivace pro další zájemce.
+ 
+**Zvolte si prosím variantu zapůjčování:**
+1) osobní setkání se zájemcem (kontakt email i telefon, nebo jen jedno z toho - kontakty budou neveřejně k dispozici jen těm, kdo sami půjčují - "členům" knihovny)
+2) kniha bude k vyzvednutí na určeném místě od určitého dne - (zatím) Městská knihovna, cukrárna LM Café, Fénix
 
 ## Jak to bude fungovat: 
 * Půjčit si můžete vždy jen jednu knihu. 
